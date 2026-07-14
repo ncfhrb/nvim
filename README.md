@@ -8,7 +8,7 @@ Notable features include:
 - telescope (mappings start with `<space>f`)
 - basic LSP + completion setup
 - neogit (`<space>g`)
-- some small quality-of-life plugin
+- some small quality-of-life plugins
 
 Yes, I don't have treesitter and a colorscheme set up yet lol.
 
